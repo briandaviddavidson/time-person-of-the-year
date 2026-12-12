@@ -9,6 +9,24 @@ export default function Feature({ person }) {
 
   return (
     <section className="feature" aria-labelledby="feature-name">
+      {person.photo && (
+        <figure className="feature__photo">
+          <img
+            src={`${process.env.PUBLIC_URL}/${person.photo}`}
+            alt={`Portrait of ${person.name}`}
+          />
+          <figcaption>
+            Photo:{' '}
+            <a href={person.photoSource} target="_blank" rel="noopener noreferrer">
+              {person.photoCredit}
+            </a>
+            ,{' '}
+            <a href={person.photoLicenseUrl} target="_blank" rel="noopener noreferrer">
+              {person.photoLicense}
+            </a>
+          </figcaption>
+        </figure>
+      )}
       <p className="feature__eyebrow">
         {person.year} {person.honor.replace(/year/, 'Year')}
       </p>

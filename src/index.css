@@ -368,3 +368,28 @@ body {
   margin: var(--space-3) auto 0;
   color: var(--muted);
 }
+
+.feature__photo {
+  margin: 0 auto var(--space-6);
+  width: 180px;
+}
+
+.feature__photo img {
+  display: block;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  border: 3px solid var(--time-red);
+}
+
+.feature__photo figcaption {
+  margin-top: var(--space-2);
+  color: var(--muted);
+  font-size: 0.7rem;
+}
+
+.feature__photo figcaption a {
+  color: inherit;
+}
