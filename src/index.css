@@ -80,7 +80,7 @@ body {
 
 .masthead {
   text-align: center;
-  padding: var(--space-12) var(--space-4) var(--space-8);
+  padding: var(--space-4) var(--space-4);
 }
 
 .logo {
