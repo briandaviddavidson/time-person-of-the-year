@@ -3,6 +3,7 @@ import {scaleLinear} from 'd3-scale';
 import {honorTimelineData, HONOR_GROUPS} from './prepData';
 import {useTooltip, Tooltip} from './Tooltip';
 import CollapsibleCard from './CollapsibleCard';
+import {isHighlighted} from './highlight';
 
 const W = 640;
 const M = {top: 16, right: 14, bottom: 30, left: 14};
@@ -88,6 +89,19 @@ export default function HonorTimeline() {
               onMouseLeave={hide}
             />
           ))}
+          {placed.filter(isHighlighted).map((d) => {
+            const sx = x(d.year) + CELL / 2;
+            const sy = baseY - (d.stackIdx + 1) * (CELL + GAP);
+            return (
+              <g key="hl" pointerEvents="none">
+                <line className="hl-leader" x1={sx} x2={sx} y1={M.top - 3} y2={sy - 2} />
+                <rect className="hl-ring" x={x(d.year) - 2} y={sy - 2} width={CELL + 4} height={CELL + 4} rx="2.5" />
+                <text className="hl-label" x={sx + 4} y={M.top - 6} textAnchor="end">
+                  {d.name}, {d.year}
+                </text>
+              </g>
+            );
+          })}
         </svg>
         <Tooltip tip={tip} />
       </div>
