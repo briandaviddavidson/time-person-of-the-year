@@ -5,6 +5,7 @@ import {forceSimulation, forceX, forceY, forceCollide} from 'd3-force';
 import {ageData, HONOR_GROUPS} from './prepData';
 import {useTooltip, Tooltip} from './Tooltip';
 import CollapsibleCard from './CollapsibleCard';
+import {isHighlighted} from './highlight';
 
 const W = 640;
 const H = 300;
@@ -89,6 +90,15 @@ export default function AgeBeeswarm() {
               onMouseMove={(e) => show(e, tipFor(d))}
               onMouseLeave={hide}
             />
+          ))}
+          {nodes.filter(isHighlighted).map((d) => (
+            <g key="hl" pointerEvents="none">
+              <line className="hl-leader" x1={d.x} x2={d.x} y1={d.y - R - 3} y2={M.top + 16} />
+              <circle className="hl-ring" cx={d.x} cy={d.y} r={R + 3} />
+              <text className="hl-label" x={d.x} y={M.top + 12} textAnchor="middle">
+                {d.name}, {d.age}
+              </text>
+            </g>
           ))}
         </svg>
         <Tooltip tip={tip} />

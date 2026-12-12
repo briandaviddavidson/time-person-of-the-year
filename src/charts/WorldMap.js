@@ -3,7 +3,8 @@ import {geoNaturalEarth1, geoPath, geoGraticule10} from 'd3-geo';
 import {scaleThreshold} from 'd3-scale';
 import {feature} from 'topojson-client';
 import topo from 'world-atlas/countries-110m.json';
-import {countryData, NO_POLYGON} from './prepData';
+import {countryData, NO_POLYGON, COUNTRY_ALIASES} from './prepData';
+import {HIGHLIGHT, highlightActive} from './highlight';
 import {useTooltip, Tooltip} from './Tooltip';
 import CollapsibleCard from './CollapsibleCard';
 
@@ -91,6 +92,21 @@ export default function WorldMap() {
                 />
               );
             })}
+            {highlightActive() &&
+              land.features
+                .filter((f) => f.properties.name === (COUNTRY_ALIASES[HIGHLIGHT.country] || HIGHLIGHT.country))
+                .map((f) => {
+                  const [cx, cy] = path.centroid(f);
+                  return (
+                    <g key="hl" pointerEvents="none">
+                      <path className="hl-outline" d={path(f)} />
+                      <circle className="hl-ring" cx={cx} cy={cy} r={5} />
+                      <text className="hl-label" x={cx} y={cy + 20} textAnchor="middle">
+                        {HIGHLIGHT.name}, {HIGHLIGHT.year}
+                      </text>
+                    </g>
+                  );
+                })}
           </svg>
           <Tooltip tip={tip} />
 

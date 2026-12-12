@@ -3,6 +3,7 @@ import {scaleLinear} from 'd3-scale';
 import {repeatHonoreesData} from './prepData';
 import {useTooltip, Tooltip} from './Tooltip';
 import CollapsibleCard from './CollapsibleCard';
+import {HIGHLIGHT, highlightActive} from './highlight';
 
 const W = 640;
 const ROW = 20;
@@ -37,6 +38,9 @@ export default function RepeatHonorees() {
         <>
           Fourteen honorees earned the title twice — only Franklin D. Roosevelt did it three
           times. Each dot is a year they were named; the line spans their first to last.
+          {highlightActive() && !repeats.some((r) => r.name === HIGHLIGHT.name) && (
+            <> {HIGHLIGHT.name} ({HIGHLIGHT.year}) is a first-time honoree, so he isn’t on this list.</>
+          )}
         </>
       }
     >
