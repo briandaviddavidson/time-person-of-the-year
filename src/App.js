@@ -1,6 +1,7 @@
 import React from 'react';
 import './App.css';
 import Table from './Table.js';
+import Feature from './Feature';
 import Visualizations from './charts/Visualizations';
 let people = require('./data/people.json');
 
@@ -9,6 +10,7 @@ class App extends React.Component {
     const years = people.map((p) => Number(p.year)).filter(Boolean);
     const firstYear = Math.min(...years);
     const lastYear = Math.max(...years);
+    const latest = people.find((p) => Number(p.year) === lastYear);
 
     return (
       <div className="App">
@@ -22,6 +24,7 @@ class App extends React.Component {
           </p>
         </header>
         <main>
+          <Feature person={latest} />
           <Visualizations />
           <div className="table-wrap">
             <Table people={people} />

@@ -1251,5 +1251,16 @@
     "title": "",
     "category": "Technology",
     "context": "The tech leaders behind the rise of artificial intelligence, including Sam Altman, Demis Hassabis, Jensen Huang and Elon Musk"
+  },
+  {
+    "year": "2026",
+    "honor": "Person of the year",
+    "name": "Dario Amodei",
+    "country": "United States",
+    "birth": "1983",
+    "death": "",
+    "title": "CEO of Anthropic",
+    "category": "Technology",
+    "context": "Pioneered a new form of AI, spoke to both its promise and its risks, and led the race to build it"
   }
 ]

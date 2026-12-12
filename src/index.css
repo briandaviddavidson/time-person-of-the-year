@@ -315,3 +315,56 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Featured (latest) honoree
+   -------------------------------------------------------------------------- */
+
+.feature {
+  width: min(1120px, calc(100% - 2 * var(--space-4)));
+  margin: 0 auto var(--space-8);
+  padding: var(--space-8) var(--space-6);
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--time-red);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+}
+
+.feature__eyebrow {
+  margin: 0;
+  color: var(--time-red);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.feature__name {
+  margin: var(--space-3) 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 7vw, 4rem);
+  line-height: 1.05;
+}
+
+.feature__name a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.feature__name a:hover {
+  color: var(--time-red-dark);
+}
+
+.feature__title {
+  margin: 0;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.feature__context {
+  max-width: 40rem;
+  margin: var(--space-3) auto 0;
+  color: var(--muted);
+}
