@@ -13,17 +13,21 @@ export default function Feature({ person }) {
         <figure className="feature__photo">
           <img
             src={`${process.env.PUBLIC_URL}/${person.photo}`}
-            alt={`Portrait of ${person.name}`}
+            alt={`${person.name} on the cover of TIME`}
           />
           <figcaption>
-            Photo:{' '}
+            Cover:{' '}
             <a href={person.photoSource} target="_blank" rel="noopener noreferrer">
               {person.photoCredit}
             </a>
-            ,{' '}
-            <a href={person.photoLicenseUrl} target="_blank" rel="noopener noreferrer">
-              {person.photoLicense}
-            </a>
+            {person.photoLicense && (
+              <>
+                ,{' '}
+                <a href={person.photoLicenseUrl} target="_blank" rel="noopener noreferrer">
+                  {person.photoLicense}
+                </a>
+              </>
+            )}
           </figcaption>
         </figure>
       )}

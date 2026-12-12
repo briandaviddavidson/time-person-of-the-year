@@ -371,17 +371,15 @@ body {
 
 .feature__photo {
   margin: 0 auto var(--space-6);
-  width: 180px;
+  width: 220px;
 }
 
 .feature__photo img {
   display: block;
-  width: 180px;
-  height: 180px;
-  object-fit: cover;
-  object-position: 40% 25%;
-  border-radius: 50%;
-  border: 3px solid var(--time-red);
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+  box-shadow: 0 6px 20px rgba(24, 24, 27, 0.25);
 }
 
 .feature__photo figcaption {
