@@ -1261,6 +1261,9 @@
     "death": "",
     "title": "CEO of Anthropic",
     "category": "Technology",
-    "context": "Pioneered a new form of AI, spoke to both its promise and its risks, and led the race to build it"
+    "context": "Pioneered a new form of AI, spoke to both its promise and its risks, and led the race to build it",
+    "photo": "photos/dario-amodei.jpg",
+    "photoCredit": "TIME",
+    "photoSource": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
   }
 ]
