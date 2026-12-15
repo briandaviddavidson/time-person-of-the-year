@@ -12,7 +12,7 @@ export default function Feature({ person }) {
       {person.photo && (
         <figure className="feature__photo">
           <img
-            src={`${process.env.PUBLIC_URL}/${person.photo}`}
+            src={`${import.meta.env.BASE_URL}${person.photo}`}
             alt={`${person.name} on the cover of TIME`}
           />
           <figcaption>

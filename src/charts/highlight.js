@@ -2,7 +2,7 @@
 // decide whether to mark a record; the spotlight switches itself off after
 // December 31 of the honoree's year, so no cleanup is needed in the new year.
 
-const people = require('../data/people.json');
+import people from '../data/people.json';
 
 const latest = people.reduce((a, b) => (Number(b.year) > Number(a.year) ? b : a));
 
