@@ -5,6 +5,7 @@ import {max} from 'd3-array';
 import {decadeCategoryData, CATEGORY_COLORS} from './prepData';
 import {useTooltip, Tooltip} from './Tooltip';
 import CollapsibleCard from './CollapsibleCard';
+import {HIGHLIGHT, highlightActive} from './highlight';
 
 const W = 640;
 const H = 340;
@@ -103,6 +104,22 @@ export default function CategoryStream() {
               />
             );
           })}
+          {highlightActive() && (() => {
+            const layer = series.find((l) => l.key === HIGHLIGHT.category);
+            const pt = layer && layer.find((p) => p.data.decade === Math.floor(HIGHLIGHT.year / 10) * 10);
+            if (!pt) return null;
+            const px = x(pt.data.decade);
+            const py = y((pt[0] + pt[1]) / 2);
+            return (
+              <g pointerEvents="none">
+                <line className="hl-leader" x1={px} x2={px} y1={py - 7} y2={py - 26} />
+                <circle className="hl-ring" cx={px} cy={py} r={6} />
+                <text className="hl-label" x={px + 4} y={py - 30} textAnchor="end">
+                  {HIGHLIGHT.name}, {HIGHLIGHT.year}
+                </text>
+              </g>
+            );
+          })()}
         </svg>
         <Tooltip tip={tip} />
       </div>
