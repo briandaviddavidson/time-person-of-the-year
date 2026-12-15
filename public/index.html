@@ -15,6 +15,18 @@
     <link rel="icon" type="image/png" sizes="32x32" href="%PUBLIC_URL%/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="%PUBLIC_URL%/favicon-16x16.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--
+      The site is served as static files, so response headers can't be set here.
+      This meta CSP is the next best thing. The sha256 allows the inline Google
+      Analytics snippet that the website build injects. If that snippet changes,
+      update the hash or analytics will be blocked. 'unsafe-inline' for styles
+      is needed because React and d3 set inline styles.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'sha256-MU3KXODgRxFCgIa5CzBZdfOexpjTO31+9QvoiEoeJLY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="theme-color" content="#ED1C24" />
     <meta
       name="description"
