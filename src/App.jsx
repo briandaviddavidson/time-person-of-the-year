@@ -1,9 +1,10 @@
 import React from 'react';
 import './App.css';
-import Table from './Table.js';
+import Table from './Table';
 import Feature from './Feature';
 import Visualizations from './charts/Visualizations';
-let people = require('./data/people.json');
+import peopleData from './data/people.json';
+let people = peopleData;
 
 class App extends React.Component {
   render() {

@@ -21,16 +21,16 @@ You need Node.js and Yarn.
 
 ```sh
 yarn install
-yarn start      # dev server at http://localhost:3000
-yarn test       # Jest + React Testing Library, watch mode
-yarn build      # production build in build/
+yarn start      # Vite dev server at http://localhost:3000/time/
+yarn test       # Vitest + React Testing Library, watch mode
+yarn build      # production build in build/ (Vite)
 ```
 
 The project was bootstrapped with [Create React App](https://create-react-app.dev/) (`react-scripts` 5).
 
 ## Deploying
 
-The app is served from [briandaviddavidson.com/time/](https://briandaviddavidson.com/time/). `homepage` in `package.json` sets that base path for the build (the website's build script also passes `PUBLIC_URL=/time`). The old `/time-person-of-the-year/` path redirects there.
+The app is served from [briandaviddavidson.com/time/](https://briandaviddavidson.com/time/). `base` in `vite.config.mjs` sets that path (default `/time/`; the website's build script also passes `PUBLIC_URL=/time`, which is honored). The old `/time-person-of-the-year/` path redirects there.
 
 It's deployed as part of the [personal website](https://github.com/briandaviddavidson/briandaviddavidson.com): that repo's build script clones this repo, runs `yarn build`, and publishes the output under `/time/`. To ship a change, merge it here, then run the deploy from the website repo.
 

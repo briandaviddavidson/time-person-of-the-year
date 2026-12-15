@@ -1,7 +1,7 @@
 // Derives chart-ready datasets from the raw people.json once at module load.
 // Free-text fields (title, context) are kept for tooltips, not aggregation.
 
-const people = require('../data/people.json');
+import people from '../data/people.json';
 
 const num = (v) => {
   const n = parseInt(v, 10);
