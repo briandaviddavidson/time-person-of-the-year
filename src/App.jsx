@@ -16,7 +16,9 @@ class App extends React.Component {
     return (
       <div className="App">
         <header className="masthead">
-          <h1 className="logo">TIME</h1>
+          <h1 className="logo">
+            TIME<span className="sr-only"> Person of the Year</span>
+          </h1>
           <p className="masthead__subtitle">Person of the Year</p>
           <hr className="masthead__rule" />
           <p className="masthead__meta">
