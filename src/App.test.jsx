@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import App from './App';
 
 test('renders the TIME masthead', () => {
@@ -15,4 +15,12 @@ test('renders the "Beyond the table" visualizations section', () => {
   expect(
     screen.getByRole('heading', { name: /Beyond the table/i, level: 2 })
   ).toBeInTheDocument();
+});
+
+test('the full table starts collapsed and can be opened', () => {
+  render(<App />);
+  const toggle = screen.getByRole('button', { name: /every honoree/i });
+  expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  fireEvent.click(toggle);
+  expect(toggle).toHaveAttribute('aria-expanded', 'true');
 });

@@ -1,0 +1,62 @@
+.explorer {
+  max-width: 720px;
+  margin: 0 auto var(--space-12);
+  padding: 0 var(--space-4);
+  text-align: center;
+}
+
+.explorer h2 {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 4.5vw, 40px);
+  color: var(--ink);
+  margin: 0;
+}
+
+.explorer__lede { color: var(--muted); margin: var(--space-2) 0 var(--space-6); }
+
+.explorer__controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.explorer__controls button,
+.explorer__controls select {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: 600 16px var(--font-body);
+  cursor: pointer;
+}
+
+.explorer__controls button:disabled { opacity: .4; cursor: default; }
+
+.explorer__controls .explorer__surprise { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+
+.explorer__card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-6);
+  margin-top: var(--space-4);
+}
+
+.explorer__card h3 { font-family: var(--font-display); font-size: 28px; margin: var(--space-2) 0; }
+.explorer__card a { color: var(--ink); }
+.explorer__eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #c20f16; margin: 0; }
+.explorer__meta { color: var(--muted); margin: 0 0 var(--space-2); }
+
+.explorer__photo { margin: 0 auto var(--space-4); max-width: 220px; }
+.explorer__photo img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: contain; border-radius: var(--radius); }
+.explorer__photo figcaption { font-size: 12px; color: var(--muted); margin-top: var(--space-2); }
+.explorer__photo figcaption a, .explorer__more a { color: inherit; text-decoration: underline; }
+.explorer__more { margin: var(--space-4) 0 0; font-size: 14px; }
+.explorer__vault { margin-top: var(--space-6); font-size: 14px; color: var(--muted); }
+.explorer__vault a { color: inherit; }

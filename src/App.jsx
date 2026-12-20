@@ -3,6 +3,8 @@ import './App.css';
 import Table from './Table';
 import Feature from './Feature';
 import Visualizations from './charts/Visualizations';
+import CollapsibleCard from './charts/CollapsibleCard';
+import YearExplorer from './YearExplorer';
 import peopleData from './data/people.json';
 let people = peopleData;
 
@@ -28,8 +30,11 @@ class App extends React.Component {
           <Feature person={latest} />
           <Visualizations />
           <div className="table-wrap">
-            <Table people={people} />
+            <CollapsibleCard title={`Every honoree (${people.length})`} sub="Tap a column heading to sort." defaultOpen={false}>
+              <Table people={people} />
+            </CollapsibleCard>
           </div>
+          <YearExplorer people={people} />
         </main>
       </div>
     );
