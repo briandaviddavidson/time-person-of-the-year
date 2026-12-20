@@ -1,0 +1,826 @@
+{
+  "1927|Charles Lindbergh": {
+    "article": "Charles Lindbergh",
+    "photo": "photos/years/1927-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Lindbergh_Time_cover_1928.jpg",
+    "author": "S.J. WOOLF",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1928|Walter Chrysler": {
+    "article": "Walter Chrysler",
+    "photo": "photos/years/1928-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Walter_Chysler_Time_cover_1929.webp",
+    "author": "Time Magazine",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1929|Owen D. Young": {
+    "article": "Owen D. Young",
+    "photo": "photos/years/1929-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Owen_D._Young_on_TIME_Magazine,_January_6,_1930.jpg",
+    "author": "TIME magazine. Artist not mentioned on the cover.",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1930|Mahatma Gandhi": {
+    "article": "Mahatma Gandhi",
+    "photo": "photos/years/1930-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gandhi_Time_cover_1931.jpg",
+    "author": "Time Magazine",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1931|Pierre Laval": {
+    "article": "Pierre Laval",
+    "photo": "photos/years/1931-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Laval_Time_cover.jpg",
+    "author": "Time magazine",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1932|Franklin D. Roosevelt": {
+    "article": "Franklin D. Roosevelt",
+    "photo": "photos/years/1932-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_on_Time_cover_1933.webp",
+    "author": "Time Magazine",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1933|Hugh S. Johnson": {
+    "article": "Hugh S. Johnson",
+    "photo": "photos/years/1933-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1933_Time_Man_of_the_Year_cover.jpg",
+    "author": "Cover credit: O. J. Jordan",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1934|Franklin D. Roosevelt": {
+    "article": "Franklin D. Roosevelt",
+    "photo": "photos/years/1934-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_Time_cover_1935.jpg",
+    "author": "Keystone",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1935|Haile Selassie": {
+    "article": "Haile Selassie",
+    "photo": "photos/years/1935-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Haile_Selassie_Time_cover_1936.jpg",
+    "author": "Jerry Farnsworth",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1936|Wallis Simpson": {
+    "article": "Wallis Simpson",
+    "photo": "photos/years/wallis-simpson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vincenzo_Laviosa_-_Duke_and_Duchess_of_Windsor_-_Google_Art_Project_(cropped).jpg",
+    "author": "Attributed to Angelo Laviosa / Formerly attributed to…",
+    "license": "Public domain"
+  },
+  "1937|Chiang Kai-shek": {
+    "article": "Chiang Kai-shek",
+    "photo": "photos/years/1937-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_%26_Mme._Chiang_Time_Cover.jpg",
+    "author": "Cover credit: International TIME Magazine",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1937|Soong Mei-ling": {
+    "article": "Soong Mei-ling",
+    "photo": "photos/years/1937-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_%26_Mme._Chiang_Time_Cover.jpg",
+    "author": "Cover credit: International TIME Magazine",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1938|Adolf Hitler": {
+    "article": "Adolf Hitler",
+    "photo": "photos/years/adolf-hitler.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hitler_portrait_crop_(cropped)(2).jpg",
+    "author": "Heinrich Hoffmann",
+    "license": "CC BY-SA 3.0 de"
+  },
+  "1939|Joseph Stalin": {
+    "article": "Joseph Stalin",
+    "photo": "photos/years/joseph-stalin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg",
+    "author": "Franklin D. Roosevelt Library Public Domain Photographs",
+    "license": "Public domain"
+  },
+  "1940|Winston Churchill": {
+    "article": "Winston Churchill",
+    "photo": "photos/years/winston-churchill.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+    "author": "",
+    "license": "Public domain"
+  },
+  "1941|Franklin D. Roosevelt": {
+    "article": "Franklin D. Roosevelt",
+    "photo": "photos/years/franklin-d-roosevelt.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
+    "author": "Leon Perskie",
+    "license": "CC BY 2.0"
+  },
+  "1942|Joseph Stalin": {
+    "article": "Joseph Stalin",
+    "photo": "photos/years/joseph-stalin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg",
+    "author": "Franklin D. Roosevelt Library Public Domain Photographs",
+    "license": "Public domain"
+  },
+  "1943|George Marshall": {
+    "article": "George C. Marshall",
+    "photo": "photos/years/george-c-marshall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:General_George_C._Marshall,_official_military_photo,_1946_(cropped)(c).JPEG",
+    "author": "Unknown author",
+    "license": "Public domain"
+  },
+  "1944|Dwight D. Eisenhower": {
+    "article": "Dwight D. Eisenhower",
+    "photo": "photos/years/dwight-d-eisenhower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg",
+    "author": "White House",
+    "license": "Public domain"
+  },
+  "1945|Harry S. Truman": {
+    "article": "Harry S. Truman",
+    "photo": "photos/years/harry-s-truman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg",
+    "author": "National Archives and Records Administration. Office of…",
+    "license": "Public domain"
+  },
+  "1946|James F. Byrnes": {
+    "article": "James F. Byrnes",
+    "photo": "photos/years/james-f-byrnes.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:James_F._Byrnes_cph.3c32232_(cropped)(b).jpg",
+    "author": "Harris & Ewing",
+    "license": "Public domain"
+  },
+  "1947|George Marshall": {
+    "article": "George C. Marshall",
+    "photo": "photos/years/george-c-marshall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:General_George_C._Marshall,_official_military_photo,_1946_(cropped)(c).JPEG",
+    "author": "Unknown author",
+    "license": "Public domain"
+  },
+  "1948|Harry S. Truman": {
+    "article": "Harry S. Truman",
+    "photo": "photos/years/harry-s-truman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg",
+    "author": "National Archives and Records Administration. Office of…",
+    "license": "Public domain"
+  },
+  "1949|Winston Churchill": {
+    "article": "Winston Churchill",
+    "photo": "photos/years/winston-churchill.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+    "author": "",
+    "license": "Public domain"
+  },
+  "1950|The American Soldier": {
+    "article": "Korean War",
+    "photo": "photos/years/1950-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Man-of-the-Year-TIME-1951.jpg",
+    "author": "Time Inc., illustration by Ernest Hamlin Baker. Time…",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1951|Mohammad Mossadegh": {
+    "article": "Mohammad Mosaddegh",
+    "photo": "photos/years/mohammad-mosaddegh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dr_Mohammad_Mosaddeq.jpg",
+    "author": "International News Photos",
+    "license": "Public domain"
+  },
+  "1952|Elizabeth II": {
+    "article": "Elizabeth II",
+    "photo": "photos/years/elizabeth-ii.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg",
+    "author": "Donald McKague",
+    "license": "Public domain"
+  },
+  "1953|Konrad Adenauer": {
+    "article": "Konrad Adenauer",
+    "photo": "photos/years/konrad-adenauer.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Adenauer_Bouserath3.jpg",
+    "author": "Peter Bouserath",
+    "license": "CC BY-SA 3.0 de"
+  },
+  "1954|John Foster Dulles": {
+    "article": "John Foster Dulles",
+    "photo": "photos/years/john-foster-dulles.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Foster_Dulles_Nov_49-cropped_(2).jpg",
+    "author": "Unknown, dedicated to Bettmann Archive, presumably U.S.…",
+    "license": "Public domain"
+  },
+  "1955|Harlow Curtice": {
+    "article": "Harlow Curtice",
+    "photo": "photos/years/harlow-curtice.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mr._Harlow_H._Curtice,_General_Manager._Buick_Motor_Division.jpg",
+    "author": "New York Public Library",
+    "license": "Public domain"
+  },
+  "1956|The Hungarian Freedom Fighter": {
+    "article": "Hungarian Revolution of 1956",
+    "photo": "photos/years/1956-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TIME_Magazine_Cover_Hungarian_Patriot,_Man_of_the_Year.jpg",
+    "author": "Time Inc.",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1957|Nikita Khrushchev": {
+    "article": "Nikita Khrushchev",
+    "photo": "photos/years/nikita-khrushchev.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg",
+    "author": "TASS",
+    "license": "Public domain"
+  },
+  "1958|Charles de Gaulle": {
+    "article": "Charles de Gaulle",
+    "photo": "photos/years/charles-de-gaulle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg",
+    "author": "Office of War Information, Overseas Picture Division.…",
+    "license": "Public domain"
+  },
+  "1959|Dwight D. Eisenhower": {
+    "article": "Dwight D. Eisenhower",
+    "photo": "photos/years/dwight-d-eisenhower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg",
+    "author": "White House",
+    "license": "Public domain"
+  },
+  "1960|American Scientists": {
+    "article": "Linus Pauling",
+    "photo": "photos/years/linus-pauling.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Linus_Pauling_in_the_1940s.jpg",
+    "author": "Unknown author",
+    "license": "CC BY-SA 2.0",
+    "shows": "Linus Pauling, one of those named"
+  },
+  "1961|John F. Kennedy": {
+    "article": "John F. Kennedy",
+    "photo": "photos/years/john-f-kennedy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+    "author": "Cecil W. Stoughton",
+    "license": "Public domain"
+  },
+  "1962|Pope John XXIII": {
+    "article": "Pope John XXIII",
+    "photo": "photos/years/1962-cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pope_John_XXIII_-_Time_Magazine_Cover_-_January_4,_1963.jpg",
+    "author": "Bernard Safran",
+    "license": "Public domain",
+    "cover": true
+  },
+  "1963|Martin Luther King Jr.": {
+    "article": "Martin Luther King Jr.",
+    "photo": "photos/years/martin-luther-king-jr.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ds_Martin_Luther_King_op_Schiphol,_(kop),_Bestanddeelnr_916-7705_(cropped).jpg",
+    "author": "Hugo van Gelderen / Anefo",
+    "license": "CC0"
+  },
+  "1964|Lyndon B. Johnson": {
+    "article": "Lyndon B. Johnson",
+    "photo": "photos/years/lyndon-b-johnson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg",
+    "author": "Arnold Newman",
+    "license": "Public domain"
+  },
+  "1965|William Westmoreland": {
+    "article": "William Westmoreland",
+    "photo": "photos/years/william-westmoreland.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gen_William_C_Westmoreland_b.jpg",
+    "author": "Unknown author",
+    "license": "Public domain"
+  },
+  "1966|The Inheritor": {
+    "article": "Baby boomers",
+    "photo": "photos/years/woodstock.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Woodstock_poster.jpg",
+    "author": "Arnold Skolnick",
+    "license": "Public domain",
+    "shows": "young people at Woodstock, 1969"
+  },
+  "1967|Lyndon B. Johnson": {
+    "article": "Lyndon B. Johnson",
+    "photo": "photos/years/lyndon-b-johnson.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg",
+    "author": "Arnold Newman",
+    "license": "Public domain"
+  },
+  "1968|The Apollo 8 Astronauts (William Anders)": {
+    "article": "William Anders",
+    "photo": "photos/years/william-anders.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:William_Anders.jpg",
+    "author": "NASA",
+    "license": "Public domain"
+  },
+  "1968|The Apollo 8 Astronauts (Frank Borman)": {
+    "article": "Frank Borman",
+    "photo": "photos/years/frank-borman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Frank_Borman_NASA_Portrait_(S64-31455).jpg",
+    "author": "NASA",
+    "license": "Public domain"
+  },
+  "1968|The Apollo 8 Astronauts (Jim Lovell)": {
+    "article": "Jim Lovell",
+    "photo": "photos/years/jim-lovell.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Lovell.jpg",
+    "author": "NASA",
+    "license": "Public domain"
+  },
+  "1969|The Middle Americans": {
+    "article": "Silent majority",
+    "photo": "photos/years/nuclear-family.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:W.H._Shumard_family,_circa_1955.jpg",
+    "author": "Seattle Municipal Archives from Seattle, WA",
+    "license": "CC BY 2.0",
+    "shows": "an American family, about 1955"
+  },
+  "1970|Willy Brandt": {
+    "article": "Willy Brandt",
+    "photo": "photos/years/willy-brandt.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F057884-0009,_Willy_Brandt.jpg",
+    "author": "Engelbert Reineke",
+    "license": "CC BY-SA 3.0 de"
+  },
+  "1971|Richard Nixon": {
+    "article": "Richard Nixon",
+    "photo": "photos/years/richard-nixon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait_(2).jpg",
+    "author": "Department of Defense. Department of the Army. Office of…",
+    "license": "Public domain"
+  },
+  "1972|Richard Nixon": {
+    "article": "Richard Nixon",
+    "photo": "photos/years/richard-nixon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait_(2).jpg",
+    "author": "Department of Defense. Department of the Army. Office of…",
+    "license": "Public domain"
+  },
+  "1972|Henry Kissinger": {
+    "article": "Henry Kissinger",
+    "photo": "photos/years/henry-kissinger.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Henry_A._Kissinger,_U.S._Secretary_of_State,_1973-1977.jpg",
+    "author": "U.S. Department of State from United States",
+    "license": "Public domain"
+  },
+  "1973|John Sirica": {
+    "article": "John Sirica",
+    "photo": "photos/years/john-sirica.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Sirica_c._1973.jpg",
+    "author": "Associated Press",
+    "license": "Public domain"
+  },
+  "1974|King Faisal": {
+    "article": "Faisal of Saudi Arabia",
+    "photo": "photos/years/faisal-of-saudi-arabia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:King_Faisal_bin_Abdulaziz_(cropped)(b).jpg",
+    "author": "Louis Fabian Bachrach Jr.",
+    "license": "Public domain"
+  },
+  "1975|American Women": {
+    "article": "Betty Ford",
+    "photo": "photos/years/betty-ford.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_First_Lady_Betty_Ford_-_NARA_(3x4_cropped).jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "shows": "Betty Ford, one of those named"
+  },
+  "1976|Jimmy Carter": {
+    "article": "Jimmy Carter",
+    "photo": "photos/years/jimmy-carter.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_(cropped).jpg",
+    "author": "White House",
+    "license": "Public domain"
+  },
+  "1977|Anwar Sadat": {
+    "article": "Anwar Sadat",
+    "photo": "photos/years/anwar-sadat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Anwar_Sadat_cropped_(cropped)(2).jpg",
+    "author": "Unknown author",
+    "license": "Public domain"
+  },
+  "1978|Deng Xiaoping": {
+    "article": "Deng Xiaoping",
+    "photo": "photos/years/deng-xiaoping.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_(cropped).jpg",
+    "author": "Unknown author",
+    "license": "Public domain"
+  },
+  "1979|Ayatollah Khomeini": {
+    "article": "Ruhollah Khomeini",
+    "photo": "photos/years/ruhollah-khomeini.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_by_Jamaran_1.jpg",
+    "author": "Different",
+    "license": "Public domain"
+  },
+  "1980|Ronald Reagan": {
+    "article": "Ronald Reagan",
+    "photo": "photos/years/ronald-reagan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg",
+    "author": "Michael Evans",
+    "license": "Public domain"
+  },
+  "1981|Lech Wałęsa": {
+    "article": "Lech Wałęsa",
+    "photo": "photos/years/lech-waesa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:03.17_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C%E6%B3%A2%E8%98%AD%E5%89%8D%E7%B8%BD%E7%B5%B1%E8%8F%AF%E5%8B%92%E6%B2%99%E4%B9%99%E8%A1%8C%E3%80%8D_-_55151702432_(cropped).jpg",
+    "author": "Taiwan Presidential Office",
+    "license": "CC BY 4.0"
+  },
+  "1982|The Computer": {
+    "article": "Personal computer",
+    "photo": "photos/years/ibm-personal-computer.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_Personal_Computer_badge_recreation.svg",
+    "author": "Own work (based on graphics by International Business…",
+    "license": "Public domain",
+    "shows": "the IBM PC of 1981"
+  },
+  "1983|Ronald Reagan": {
+    "article": "Ronald Reagan",
+    "photo": "photos/years/ronald-reagan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg",
+    "author": "Michael Evans",
+    "license": "Public domain"
+  },
+  "1983|Yuri Andropov": {
+    "article": "Yuri Andropov",
+    "photo": "photos/years/yuri-andropov.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yuri_Andropov_(cropped).jpg",
+    "author": "TASS",
+    "license": "Public domain"
+  },
+  "1984|Peter Ueberroth": {
+    "article": "Peter Ueberroth",
+    "photo": "photos/years/peter-ueberroth.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Peter_Ueberroth_1985.jpg",
+    "author": "Unknown author",
+    "license": "Public domain"
+  },
+  "1985|Deng Xiaoping": {
+    "article": "Deng Xiaoping",
+    "photo": "photos/years/deng-xiaoping.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_(cropped).jpg",
+    "author": "Unknown author",
+    "license": "Public domain"
+  },
+  "1986|Corazon Aquino": {
+    "article": "Corazon Aquino",
+    "photo": "photos/years/corazon-aquino.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Corazon_Aquino_1986.jpg",
+    "author": "Airman Gerald B. Johnson",
+    "license": "Public domain"
+  },
+  "1987|Mikhail Gorbachev": {
+    "article": "Mikhail Gorbachev",
+    "photo": "photos/years/mikhail-gorbachev.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg",
+    "author": "Vladimir",
+    "license": "CC BY-SA 3.0"
+  },
+  "1988|The Endangered Earth": {
+    "article": "The Blue Marble",
+    "photo": "photos/years/the-blue-marble.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+    "author": "Harrison Schmitt / Apollo 17",
+    "license": "Public domain",
+    "shows": "the Earth from Apollo 17"
+  },
+  "1989|Mikhail Gorbachev": {
+    "article": "Mikhail Gorbachev",
+    "photo": "photos/years/mikhail-gorbachev.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg",
+    "author": "Vladimir",
+    "license": "CC BY-SA 3.0"
+  },
+  "1990|George H. W. Bush": {
+    "article": "George H. W. Bush",
+    "photo": "photos/years/george-h-w-bush.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped_5).jpg",
+    "author": "David Valdez",
+    "license": "Public domain"
+  },
+  "1991|Ted Turner": {
+    "article": "Ted Turner",
+    "photo": "photos/years/ted-turner.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ted_Turner_April_1985_(cropped).jpg",
+    "author": "Gotfryd, Bernard, photographer",
+    "license": "Public domain"
+  },
+  "1992|Bill Clinton": {
+    "article": "Bill Clinton",
+    "photo": "photos/years/bill-clinton.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg",
+    "author": "Bob McNeely, The White House [ 1 ]",
+    "license": "Public domain"
+  },
+  "1993|The Peacemakers (Yitzhak Rabin)": {
+    "article": "Yitzhak Rabin",
+    "photo": "photos/years/yitzhak-rabin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yitzhak_Rabin_1994_Portrait_(3x4_cropped).jpg",
+    "author": "Yaakov Saar",
+    "license": "CC BY-SA 3.0"
+  },
+  "1993|The Peacemakers (Yasser Arafat)": {
+    "article": "Yasser Arafat",
+    "photo": "photos/years/yasser-arafat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leader_of_the_PLO,_Yasser_Arafat,_1996_Dan_Hadani_Archive.jpg",
+    "author": "Gideon Markowiz",
+    "license": "CC BY 4.0"
+  },
+  "1993|The Peacemakers (F. W. de Klerk)": {
+    "article": "F. W. de Klerk",
+    "photo": "photos/years/f-w-de-klerk.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:F.W._de_Klerk_wait_to_speak_in_Philadelphia,_Pennsylvania_LCCN2011634246_(cropped).tif",
+    "author": "Carol M. Highsmith",
+    "license": "Public domain"
+  },
+  "1993|The Peacemakers (Nelson Mandela)": {
+    "article": "Nelson Mandela",
+    "photo": "photos/years/nelson-mandela.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
+    "author": "Kingkongphoto & www.celebrity-photos.com from Laurel",
+    "license": "CC BY-SA 2.0"
+  },
+  "1994|Pope John Paul II": {
+    "article": "Pope John Paul II",
+    "photo": "photos/years/pope-john-paul-ii.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_(cropped).jpg",
+    "author": "Gregorini Demetrio",
+    "license": "CC BY-SA 3.0"
+  },
+  "1995|Newt Gingrich": {
+    "article": "Newt Gingrich",
+    "photo": "photos/years/newt-gingrich.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Newt_Gingrich_(52586543166)_(cropped).jpg",
+    "author": "Gage Skidmore from Surprise, AZ, United States of America",
+    "license": "CC BY-SA 2.0"
+  },
+  "1996|David Ho": {
+    "article": "David Ho",
+    "photo": "photos/years/david-ho.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_photo_(cropped_3x4).jpg",
+    "author": "Wc2713",
+    "license": "CC BY-SA 4.0"
+  },
+  "1997|Andrew Grove": {
+    "article": "Andrew Grove",
+    "photo": "photos/years/andrew-grove.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Intel_Inside_(3607903903)_(cropped).jpg",
+    "author": "Steve Jurvetson from Los Altos, USA",
+    "license": "CC BY 2.0"
+  },
+  "1998|Bill Clinton": {
+    "article": "Bill Clinton",
+    "photo": "photos/years/bill-clinton.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg",
+    "author": "Bob McNeely, The White House [ 1 ]",
+    "license": "Public domain"
+  },
+  "1998|Ken Starr": {
+    "article": "Ken Starr",
+    "photo": "photos/years/ken-starr.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenneth_W._Starr.jpg",
+    "author": "Work of the U.S. Federal Government",
+    "license": "Public domain"
+  },
+  "1999|Jeff Bezos": {
+    "article": "Jeff Bezos",
+    "photo": "photos/years/jeff-bezos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg",
+    "author": "SECWAR",
+    "license": "Public domain"
+  },
+  "1999|Albert Einstein": {
+    "article": "Albert Einstein",
+    "photo": "photos/years/albert-einstein.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "author": "Oren Jack Turner",
+    "license": "Public domain"
+  },
+  "2000|George W. Bush": {
+    "article": "George W. Bush",
+    "photo": "photos/years/george-w-bush.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg",
+    "author": "Eric Draper",
+    "license": "Public domain"
+  },
+  "2001|Rudy Giuliani": {
+    "article": "Rudy Giuliani",
+    "photo": "photos/years/rudy-giuliani.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rudy_Giuliani_2025_(cropped).jpg",
+    "author": "DHSgov",
+    "license": "Public domain"
+  },
+  "2002|The Whistleblowers (Cynthia Cooper)": {
+    "article": "Cynthia Cooper (accountant)"
+  },
+  "2002|The Whistleblowers (Coleen Rowley)": {
+    "article": "Coleen Rowley",
+    "photo": "photos/years/coleen-rowley.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coleen_rowley_1786.JPG",
+    "author": "Slowking",
+    "license": "GFDL 1.2"
+  },
+  "2002|The Whistleblowers (Sherron Watkins)": {
+    "article": "Sherron Watkins",
+    "photo": "photos/years/sherron-watkins.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:34._ISC-Symposium-Sherron_S._Watkins-HSGN_028-01742.JPG",
+    "author": "Regina Kühne",
+    "license": "CC BY-SA 4.0"
+  },
+  "2003|The American Soldier": {
+    "article": "Iraq War",
+    "photo": "photos/years/2003-invasion-of-iraq.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:U.S._Marines_with_Iraqi_POWs_-_March_21,_2003.jpg",
+    "author": "Lance Cpl. Brian L. Wickliffe, U.S. Marine Corps",
+    "license": "Public domain",
+    "shows": "U.S. Marines in Iraq, 2003"
+  },
+  "2004|George W. Bush": {
+    "article": "George W. Bush",
+    "photo": "photos/years/george-w-bush.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg",
+    "author": "Eric Draper",
+    "license": "Public domain"
+  },
+  "2005|The Good Samaritans (Bono)": {
+    "article": "Bono",
+    "photo": "photos/years/bono.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg",
+    "author": "Daniel Hazard",
+    "license": "CC BY-SA 4.0"
+  },
+  "2005|The Good Samaritans (Bill Gates)": {
+    "article": "Bill Gates",
+    "photo": "photos/years/bill-gates.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg",
+    "author": "Bogdan Hoyaux / European Union",
+    "license": "CC BY 4.0"
+  },
+  "2005|The Good Samaritans (Melinda Gates)": {
+    "article": "Melinda French Gates",
+    "photo": "photos/years/melinda-french-gates.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Melinda_Gates_2014.jpg",
+    "author": "Ministry of Women and Child Development",
+    "license": "GODL-India"
+  },
+  "2006|You": {
+    "article": "You (Time Person of the Year)",
+    "photo": "photos/years/webcam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Logicool_StreamCam_(cropped).jpg",
+    "author": "Masahiko OHKUBO from Kobe, Japan",
+    "license": "CC BY 2.0",
+    "shows": "a webcam"
+  },
+  "2007|Vladimir Putin": {
+    "article": "Vladimir Putin",
+    "photo": "photos/years/vladimir-putin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+    "author": "Kremlin.ru",
+    "license": "CC BY 4.0"
+  },
+  "2008|Barack Obama": {
+    "article": "Barack Obama",
+    "photo": "photos/years/barack-obama.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+    "author": "Official White House Photo by Pete Souza",
+    "license": "Public domain"
+  },
+  "2009|Ben Bernanke": {
+    "article": "Ben Bernanke",
+    "photo": "photos/years/ben-bernanke.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ben_Bernanke_official_portrait.jpg",
+    "author": "United States Federal Reserve",
+    "license": "Public domain"
+  },
+  "2010|Mark Zuckerberg": {
+    "article": "Mark Zuckerberg",
+    "photo": "photos/years/mark-zuckerberg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg",
+    "author": "The White House",
+    "license": "Public domain"
+  },
+  "2011|The Protester": {
+    "article": "Arab Spring",
+    "photo": "photos/years/arab-spring.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tunisian_Revolution_Protest.jpg",
+    "author": "cjb",
+    "license": "CC BY 2.0",
+    "shows": "the Arab Spring protests"
+  },
+  "2012|Barack Obama": {
+    "article": "Barack Obama",
+    "photo": "photos/years/barack-obama.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+    "author": "Official White House Photo by Pete Souza",
+    "license": "Public domain"
+  },
+  "2013|Pope Francis": {
+    "article": "Pope Francis",
+    "photo": "photos/years/pope-francis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pope_Francis_Korea_Haemi_Castle_19_(4x5_cropped).jpg",
+    "author": "Korea.net / Korean Culture and Information Service (Jeon…",
+    "license": "CC BY-SA 2.0"
+  },
+  "2014|The Ebola Fighters": {
+    "article": "Western African Ebola epidemic",
+    "photo": "photos/years/kent-brantly.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kent_Brantly.png",
+    "author": "Executive Office of the President",
+    "license": "Public domain",
+    "shows": "Dr. Kent Brantly, one of those honored"
+  },
+  "2015|Angela Merkel": {
+    "article": "Angela Merkel",
+    "photo": "photos/years/angela-merkel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0"
+  },
+  "2016|Donald Trump": {
+    "article": "Donald Trump",
+    "photo": "photos/years/donald-trump.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "author": "Daniel Torok",
+    "license": "Public domain"
+  },
+  "2017|The Silence Breakers": {
+    "article": "MeToo movement",
+    "photo": "photos/years/metoo-movement.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Can_You_Hear_Me_Now%3F_-MeToo_(39787332552).jpg",
+    "author": "Alec Perkins from Hoboken, USA",
+    "license": "CC BY 2.0",
+    "shows": "the #MeToo movement"
+  },
+  "2018|The Guardians": {
+    "article": "Jamal Khashoggi",
+    "photo": "photos/years/jamal-khashoggi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jamal_Khashoggi_in_March_2018_(cropped).jpg",
+    "author": "April Brady / POMED",
+    "license": "CC BY 2.0",
+    "shows": "Jamal Khashoggi, one of those named"
+  },
+  "2019|Greta Thurnburg": {
+    "article": "Greta Thunberg",
+    "photo": "photos/years/greta-thunberg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Greta_Thunberg_in_May_2026_(cropped_3x4).jpg",
+    "author": "Kushal Das",
+    "license": "CC BY-SA 4.0"
+  },
+  "2020|Kamala Harris": {
+    "article": "Kamala Harris",
+    "photo": "photos/years/kamala-harris.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamala_Harris_Vice_Presidential_Portrait.jpg",
+    "author": "Lawrence Jackson",
+    "license": "Public domain"
+  },
+  "2020|Joe Biden": {
+    "article": "Joe Biden",
+    "photo": "photos/years/joe-biden.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
+    "author": "Adam Schultz",
+    "license": "Public domain"
+  },
+  "2021|Elon Musk": {
+    "article": "Elon Musk",
+    "photo": "photos/years/elon-musk.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 4.0"
+  },
+  "2022|Volodymyr Zelensky": {
+    "article": "Volodymyr Zelenskyy",
+    "photo": "photos/years/volodymyr-zelenskyy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+    "author": "Press Service of the President of Ukraine",
+    "license": "CC BY 4.0"
+  },
+  "2023|Taylor Swift": {
+    "article": "Taylor Swift",
+    "photo": "photos/years/taylor-swift.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+    "author": "iHeartRadioCA",
+    "license": "CC BY 3.0"
+  },
+  "2024|Donald Trump": {
+    "article": "Donald Trump",
+    "photo": "photos/years/donald-trump.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "author": "Daniel Torok",
+    "license": "Public domain"
+  },
+  "2025|The Architects of AI": {
+    "article": "Jensen Huang",
+    "photo": "photos/years/jensen-huang.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+    "author": "Anderseidesvik",
+    "license": "CC BY-SA 4.0",
+    "shows": "Jensen Huang, one of those named"
+  },
+  "2026|Dario Amodei": {
+    "article": "Dario Amodei"
+  }
+}

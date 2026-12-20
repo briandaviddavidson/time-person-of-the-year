@@ -34,7 +34,7 @@ const useSortableData = (people, config = null) => {
   return {people: sortedPeople, requestSort, sortConfig};
 };
 
-function buildUrl(name) {
+export function buildUrl(name) {
   let nameArr = name.split('(');
   let val = nameArr.length > 1 ? nameArr[1].slice(0, -1) : nameArr[0] ;
   let search = val.replace(' ', '_');

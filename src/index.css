@@ -391,3 +391,6 @@ body {
 .feature__photo figcaption a {
   color: inherit;
 }
+
+/* Inside its card, the table needs no frame of its own. */
+.table-wrap .table-scroll { box-shadow: none; margin-top: var(--space-4); }
